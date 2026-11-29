@@ -1,5 +1,7 @@
 # Memora - an adaptive spaced-repetition engine
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/memora/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/memora)
+
 <!-- at-a-glance -->
 > **An adaptive spaced-repetition engine that schedules review to the edge of forgetting — and proves it is calibrated.**  
 > **Result:** 11 unit tests + a parameter-recovery & calibration benchmark (behaviour MAE 0.012; Brier 0.10 vs 0.23/0.41 baselines).  
