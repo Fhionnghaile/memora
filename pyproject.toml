@@ -13,7 +13,7 @@ authors = [{name = "Padraig"}]
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 
 [project.optional-dependencies]
-sim = ["streamlit>=1.30", "matplotlib>=3.7"]
+sim = ["streamlit>=1.65.0", "matplotlib>=3.7"]
 bench = ["matplotlib>=3.7"]
 dev = ["pytest>=7"]
 
