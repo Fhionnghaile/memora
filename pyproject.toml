@@ -15,7 +15,7 @@ dependencies = ["numpy>=1.24", "scipy>=1.10"]
 [project.optional-dependencies]
 sim = ["streamlit>=1.30", "matplotlib>=3.7"]
 bench = ["matplotlib>=3.7"]
-dev = ["pytest>=7"]
+dev = ["pytest>=9.2.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
